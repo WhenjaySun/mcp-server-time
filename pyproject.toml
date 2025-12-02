@@ -1,0 +1,18 @@
+[project]
+name = "mcp-server-time"
+version = "0.1.0"
+description = "A simple MCP server that provides the current time"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "python-dateutil>=2.8.2",
+    "uvicorn>=0.20.0",
+    "tzdata>=2024.1"
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+mcp-server-time = "mcp_server_time:main"
